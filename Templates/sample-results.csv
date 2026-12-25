@@ -1,0 +1,10 @@
+pupil_code,stage,words_correct,words_total,passage_correct,passage_total,comprehension_correct,comprehension_total,notes
+DEMO-01,baseline,6,10,24,32,1,2,Synthetic example
+DEMO-01,endline,8,10,27,32,1,2,Synthetic example
+DEMO-02,baseline,7,10,26,32,1,2,Synthetic example
+DEMO-02,endline,9,10,28,32,2,2,Synthetic example
+DEMO-03,baseline,8,10,28,32,0,2,Synthetic example
+DEMO-03,endline,9,10,31,32,1,2,Synthetic example
+DEMO-04,baseline,9,10,30,32,2,2,Synthetic example
+DEMO-04,endline,10,10,31,32,2,2,Synthetic example
+DEMO-05,baseline,3,10,,,,,Synthetic example. Passage not assessed and endline missing
