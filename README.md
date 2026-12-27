@@ -27,3 +27,14 @@ Each 41-second video includes a practical example, a question and a next action.
 Agree the reading language and approved curriculum with each school. Pilot the check with a small group before recording baseline. Assign neutral group names and keep individual results private. Use paper or offline materials for school and home, and verify what was delivered before interpreting results.
 
 [References and scope](REFERENCES.md) · [WUM project portfolio](https://wum-advisory.vercel.app/#/projects)
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FFoundational-Reading-Recovery-Circles%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FFoundational-Reading-Recovery-Circles%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.
